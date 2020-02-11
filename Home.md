@@ -27,7 +27,7 @@ $ curl -fsSL http://bit.ly/inststew6 | sh
 
 Both of these urls are shortened of `https://raw.githubusercontent.com/argius/Stew6/master/install.sh`.
 
-Or download `install.sh` and run `$ sh install.sh`.
+Or download `install.sh` and run `$ sh install.sh`.  
 To get `install.sh`, clone or download sources, or download a release package.
 
 To uninstall, remove `~/.stew` and `$(which stew6)`.
